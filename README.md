@@ -1,6 +1,16 @@
 # Investment Research Portfolio
 
-20 educational scenarios covering valuation, venture ownership and portfolio stress. All inputs are fictional. These exercises do not represent professional client work or investment performance.
+## Featured research
+
+- [Microsoft](Microsoft.md) — cloud growth and capital spending
+- [Visa](Visa.md) — network economics and valuation
+- [Shopify](Shopify.md) — cash generation and scenario valuation
+- [Stripe](Stripe-screen.md) — private company screening memo
+- [Five year valuation model](valuation.py) — reproducible Shopify scenarios
+
+The research notes use FY2025 disclosures and a February 2026 Stripe announcement. They are historical learning exercises. Valuation assumptions are illustrative.
+
+The 20 exercises below use fictional inputs for valuation, venture ownership and portfolio stress. These exercises do not represent professional client work or investment performance.
 
 ## Case index
 
