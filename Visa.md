@@ -1,24 +1,28 @@
-# Visa | FY2025 research note
+# Visa | Investment research memorandum
 
-## Question and view
-How durable are network economics when payment volumes and client incentives change? Preliminary view: the historical margin is attractive, but assess incentives, regulation and valuation before forming an investment conclusion.
+**Research date** December 2026 · **Financial base** FY2025, September year end · **Status** Historical analysis.
 
-## Evidence
-Visa reported FY2025 net revenue of $40.000bn versus $35.926bn in FY2024, growth of 11.3%. Operating expenses were $12.906bn in FY2025. Subtracting expenses from net revenue gives operating income of $27.094bn and an operating margin of 67.7%. Fiscal year ended September 30.
+## Investment question
+How much confidence should an investor place in network margins when incentives and regulation can alter net economics? The historical margin supports further research, with client incentives and cross border activity as key variables.
 
-## Valuation exercise
-Use FY2025 operating income as the reference. Multiples are assumptions for illustration and are not a statement of current market pricing.
+## Business and evidence
+Visa operates a payment network connecting financial institutions and merchants. Net revenue reflects client incentives. FY2025 net revenue was $40.000bn versus $35.926bn in FY2024, an increase of 11.3%. Operating expenses were $12.906bn. Operating income derived from these figures was $27.094bn, or 67.7% of net revenue.
 
-| Scenario | EV / EBIT | Implied enterprise value |
+A network can process additional transactions without proportionate physical investment. The investment question is whether pricing and volume growth can offset incentives, competition and legal costs. Revenue and payment volume measure different things.
+
+## Valuation and sensitivity
+Apply assumed EV/EBIT multiples to FY2025 operating income. These are illustrative multiples and do not represent a current market comparison.
+
+| Case | Multiple | Enterprise value |
 |---|---:|---:|
 | Bear | 16x | $433.5bn |
 | Base | 20x | $541.9bn |
 | Bull | 24x | $650.3bn |
 
-The calculation omits an equity bridge and does not model future earnings growth. Compare the implied values with a dated enterprise value only after checking cash, debt and other claims.
+At 20x, a two percentage point reduction in operating margin on $40bn revenue reduces operating income by $0.8bn and implied EV by $16bn. This holds revenue constant and excludes financing claims. Build an equity bridge before comparing with a share price.
 
-## Risks and next diligence
-Consumer spending and cross-border activity can affect volumes. Client incentives may rise as a share of gross revenue. Review the annual report's revenue recognition and incentives disclosures, litigation and regulatory discussion. Reassess if net revenue growth persistently lags volume growth while incentives rise.
+## Counterargument and monitoring
+Competing payment methods and pricing pressure could slow net revenue growth. Review incentives as a share of gross revenue, cross border activity and legal disclosures. If incentives rise faster than gross revenue for a sustained period, revisit the margin assumption. Compare FY2026 results before using this historical exercise as a current view.
 
 ## Source
-[Visa FY2025 annual report](https://s29.q4cdn.com/385744025/files/doc_downloads/2025/Visa-Fiscal-2025-Annual-Report.pdf) — year-end financial highlights and consolidated statements. Historical snapshot.
+[Visa FY2025 annual report](https://s29.q4cdn.com/385744025/files/doc_downloads/2025/Visa-Fiscal-2025-Annual-Report.pdf) — financial highlights and consolidated statements. Figures in US dollars. Educational research exercise.
