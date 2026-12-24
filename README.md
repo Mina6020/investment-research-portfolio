@@ -1,33 +1,31 @@
-# Investment Research Portfolio
+# Mina Li | Investment Research Portfolio
 
-Independent educational research on companies, valuation and portfolio risk. The notes use public disclosures and clearly separate reported facts from assumptions. Research views are provisional and require updated data before investment decisions.
+Public company research, private market screening and analytical tools. The research notes use dated public disclosures. Models use stated assumptions and illustrative inputs.
 
-## Featured research
+## Independent GitHub repositories
 
-| Research | Question | Output |
-|---|---|---|
-| [Shopify](Shopify.md) | Can growth translate into durable cash margins? | Five year scenario valuation |
-| [Microsoft](Microsoft.md) | Can cloud growth justify infrastructure spending? | Earnings and multiple sensitivity |
-| [Visa](Visa.md) | How durable are network margins? | Operating margin and valuation sensitivity |
-| [Stripe](Stripe-screen.md) | What evidence is needed to underwrite a private company? | Screening memo and diligence questions |
-| [Payments landscape](Payments-landscape.md) | How do network, processor and platform economics differ? | Comparative analysis and unit economics |
+- [Shopify cash flow research](https://github.com/Mina6020/shopify-cashflow-research)
+- [Microsoft capital spending research](https://github.com/Mina6020/microsoft-capital-allocation)
+- [Visa network economics](https://github.com/Mina6020/visa-network-economics)
+- [Stripe private company screening](https://github.com/Mina6020/stripe-private-market-screen)
+- [Payment business model comparison](https://github.com/Mina6020/payments-economics-comparison)
+- [Five year cash flow valuation scenarios](https://github.com/Mina6020/five-year-valuation-model)
+- [Portfolio scenario returns and contributions](https://github.com/Mina6020/portfolio-stress-analysis)
+- [Payment volume and pricing sensitivity](https://github.com/Mina6020/payment-take-rate-model)
+- [Equity research notes](https://github.com/Mina6020/equity-research-notes) — company research collection
 
-## Analytical tools
+## Additional project directories
 
-- [valuation.py](valuation.py) calculates a five year cash flow proxy and terminal value for three illustrative Shopify scenarios. Run with python3 valuation.py.
-- [portfolio_risk.py](portfolio_risk.py) calculates weighted scenario returns and asset contributions. Run with python3 portfolio_risk.py to use fictional inputs. Optional CSV inputs use asset,weight for positions and scenario,asset,return for scenarios. Values are decimal fractions.
+- [Allocation drift and target weights](projects/portfolio-rebalancing-planner/README.md)
+- [Operating working capital scenario model](projects/working-capital-forecast/README.md)
+- [Venture ownership and exit proceeds](projects/venture-dilution-model/README.md)
+- [Discount and growth sensitivity grid](projects/valuation-sensitivity-grid/README.md)
+- [Private company diligence framework](projects/private-diligence-framework/README.md)
 
-## Research method
+## Research standards
 
-1. Identify a specific business question and dated primary sources.
-2. Separate reported figures from assumptions and show calculations.
-3. Compare downside and upside scenarios, identify counterarguments and record what would change the view.
-4. Revisit the note after new disclosures. The Microsoft and Visa notes use FY2025 as a historical base and need FY2026 updates.
+Each research note identifies its sources, assumptions, risks and monitoring questions. The tools are educational and do not represent client work or investment performance. Historical company data needs updating before current investment decisions.
 
-## Learning exercises
+## Earlier exercises
 
-[model.py](model.py) contains 20 short fictional calculation exercises. Their purpose is to practice formulas. They are distinct from the sourced company research above.
-
-## Limitations
-
-These are educational materials, not client work or an investment track record. Valuation multiples and discount rates are assumptions. The simplified models omit items needed for a full equity valuation, including a consistent bridge from enterprise to equity value. No current price target is implied.
+[model.py](model.py) contains short fictional calculation exercises. These are introductory practice materials.
