@@ -1,26 +1,28 @@
-# Microsoft | FY2025 research note
+# Microsoft | Investment research memorandum
 
-## Question and view
-Can cloud growth sustain operating margins as infrastructure investment rises? Preliminary view: keep on the research watchlist. A valuation judgment requires a current price, a net debt bridge and a forecast of capital spending.
+**Research date** December 2026 · **Financial base** FY2025, June year end · **Status** Historical analysis, update FY2026 before making a current valuation judgment.
 
-## Evidence
-Microsoft reported FY2025 revenue of $281.724bn versus $245.122bn in FY2024, an increase of 14.9%. Operating income rose from $109.433bn to $128.528bn. Operating margin increased from 44.6% to 45.6%. Intelligent Cloud revenue rose from $87.464bn to $106.265bn. Fiscal years ended June 30.
+## Investment question
+Can cloud demand justify the growing capital requirements of infrastructure? My provisional view is that the recurring software base supports resilience, while the return on incremental cloud investment remains the key uncertainty. Keep on a research watchlist pending a current cash flow forecast.
 
-Cash additions to property and equipment rose from $44.477bn to $64.551bn. Microsoft also reports finance lease obligations, which matter when estimating the full cost of infrastructure. Operating profit alone does not capture that cash burden.
+## Business and evidence
+Microsoft reports Productivity and Business Processes, Intelligent Cloud and More Personal Computing. FY2025 revenue was $281.724bn versus $245.122bn in FY2024. Operating income rose from $109.433bn to $128.528bn. Operating margin rose from 44.6% to 45.6%. Intelligent Cloud revenue grew from $87.464bn to $106.265bn, about 21.5%. Cash additions to property and equipment increased from $44.477bn to $64.551bn, about 45.1%.
 
-## Valuation exercise
-Assume FY2025 operating income of $128.528bn remains the reference denominator. The multiples below are analyst assumptions, not observed market multiples.
+The difference between revenue growth and capital spending growth motivates the research question. Spending may support future capacity, but the timing and utilization of that capacity determine returns. Cash additions exclude some lease financed investment. Check lease commitments separately.
 
-| Scenario | EV / EBIT | Implied enterprise value |
+## Valuation and sensitivity
+Use FY2025 operating income as a fixed reference. These EV/EBIT multiples are assumptions, not observed trading multiples.
+
+| Case | Multiple | Enterprise value |
 |---|---:|---:|
 | Bear | 18x | $2,313.5bn |
 | Base | 22x | $2,827.6bn |
 | Bull | 26x | $3,341.7bn |
 
-Enterprise value is operating income times the assumed multiple. To estimate equity value, adjust for cash, debt and relevant lease obligations consistently. This exercise does not calculate a share price.
+A 10% decline in operating income at the base multiple produces $2,544.9bn. A 10% increase produces $3,110.4bn. This isolates earnings sensitivity. An equity valuation also needs cash, debt, leases and share count at a consistent date.
 
-## Risks and next diligence
-Cloud demand may grow more slowly than capacity. Depreciation can rise after infrastructure is placed in service. Track cloud segment growth, operating income and capital additions. Revisit the thesis if spending continues to rise while cloud growth and margins weaken across reporting periods.
+## Counterargument and monitoring
+The strongest counterargument is that new capacity can improve utilization and lower unit costs over time. Track cloud revenue, segment operating income, capital additions and depreciation. If cloud growth slows while capital additions remain elevated, reduce confidence in the base case. Review FY2026 results and compare cash conversion before revising the valuation.
 
-## Source
-[Microsoft FY2025 annual report](https://www.microsoft.com/investor/reports/ar25/index.html) — consolidated income and cash flow statements, segment information and leases. Historical snapshot, not a live valuation.
+## Sources
+[Microsoft FY2025 annual report](https://www.microsoft.com/investor/reports/ar25/index.html) — consolidated statements, segment results and leases. Figures are in US dollars. Calculations are derived from reported figures. This is an educational research exercise.
