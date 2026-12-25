@@ -13,18 +13,15 @@ Public company research, private market screening and analytical tools. The rese
 - [Portfolio scenario returns and contributions](https://github.com/Mina6020/portfolio-stress-analysis)
 - [Payment volume and pricing sensitivity](https://github.com/Mina6020/payment-take-rate-model)
 - [Equity research notes](https://github.com/Mina6020/equity-research-notes) — company research collection
-
-## Additional project directories
-
-- [Allocation drift and target weights](projects/portfolio-rebalancing-planner/README.md)
-- [Operating working capital scenario model](projects/working-capital-forecast/README.md)
-- [Venture ownership and exit proceeds](projects/venture-dilution-model/README.md)
-- [Discount and growth sensitivity grid](projects/valuation-sensitivity-grid/README.md)
-- [Private company diligence framework](projects/private-diligence-framework/README.md)
+- [Allocation drift and target weights](https://github.com/Mina6020/portfolio-rebalancing-planner)
+- [Operating working capital scenarios](https://github.com/Mina6020/working-capital-forecast)
+- [Venture ownership and exit proceeds](https://github.com/Mina6020/venture-dilution-model)
+- [Discount and growth sensitivity grid](https://github.com/Mina6020/valuation-sensitivity-grid)
+- [Private company diligence framework](https://github.com/Mina6020/private-diligence-framework)
 
 ## Research standards
 
-Each research note identifies its sources, assumptions, risks and monitoring questions. The tools are educational and do not represent client work or investment performance. Historical company data needs updating before current investment decisions.
+Research notes identify sources, assumptions, risks and monitoring questions. The tools are educational and do not represent client work or investment performance. Historical company data needs updating before current investment decisions.
 
 ## Earlier exercises
 
