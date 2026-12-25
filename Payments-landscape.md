@@ -6,7 +6,7 @@
 Where does value accrue across payment networks, payment infrastructure and commerce platforms? Visa, Stripe and Shopify occupy different positions. Their reported volumes and revenues should not be compared as if they were identical measures.
 
 ## Business models
-Visa operates a network and earns net revenue after client incentives. Its FY2025 net revenue was $40bn and operating expenses were $12.906bn. Stripe reported $1.9tn of 2025 volume, with private financial disclosure limited. Shopify provides commerce software and merchant services. It reported 30% FY2025 revenue growth and 32% in Q3 2026. Shopify GMV measures commerce on the platform.
+Visa operates a network and earns net revenue after client incentives. Its FY2025 net revenue was $40bn. GAAP operating expenses were $16.006bn, compared with adjusted non-GAAP expenses of $12.906bn. Stripe reported $1.9tn of 2025 volume, with private financial disclosure limited. Shopify provides commerce software and merchant services. It reported 30% FY2025 revenue growth and 32% in Q3 2026. Shopify GMV measures commerce on the platform.
 
 ## Illustrative unit economics
 For a hypothetical processor, $1bn of annual volume at a 10 basis point net take rate produces $1m in net revenue. At 7 basis points it produces $0.7m, a 30% decline at unchanged volume. At 12 basis points it produces $1.2m. This exercise excludes fixed costs, losses, financing and taxes. These assumptions are fictional and are not estimates for the companies.
