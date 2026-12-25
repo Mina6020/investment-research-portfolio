@@ -1,5 +1,7 @@
 # Mina Li | Investment Research Portfolio
 
+[LinkedIn](https://www.linkedin.com/in/mina-li-fin/)
+
 A collection of 20 educational research cases covering public equities, private markets, valuation and portfolio analysis. Each case includes a visual and a link to its calculation code.
 
 ## Selected visual research
