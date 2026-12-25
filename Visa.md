@@ -6,12 +6,12 @@
 How much confidence should an investor place in network margins when incentives and regulation can alter net economics? The historical margin supports further research, with client incentives and cross border activity as key variables.
 
 ## Business and evidence
-Visa operates a payment network connecting financial institutions and merchants. Net revenue reflects client incentives. FY2025 net revenue was $40.000bn versus $35.926bn in FY2024, an increase of 11.3%. Operating expenses were $12.906bn. Operating income derived from these figures was $27.094bn, or 67.7% of net revenue.
+Visa operates a payment network connecting financial institutions and merchants. Net revenue reflects client incentives. FY2025 net revenue was $40.000bn versus $35.926bn in FY2024, an increase of 11.3%. GAAP operating expenses were $16.006bn, giving GAAP operating income of $23.994bn (60.0% margin). Adjusted non-GAAP operating expenses were $12.906bn, giving adjusted operating income of $27.094bn (67.7% margin).
 
 A network can process additional transactions without proportionate physical investment. The investment question is whether pricing and volume growth can offset incentives, competition and legal costs. Revenue and payment volume measure different things.
 
 ## Valuation and sensitivity
-Apply assumed EV/EBIT multiples to FY2025 operating income. These are illustrative multiples and do not represent a current market comparison.
+Apply assumed EV/adjusted EBIT multiples to FY2025 adjusted operating income. These are illustrative multiples and do not represent a current market comparison. A GAAP-based valuation would use $23.994bn instead.
 
 | Case | Multiple | Enterprise value |
 |---|---:|---:|
