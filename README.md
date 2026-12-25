@@ -13,7 +13,7 @@ A collection of 20 educational research cases covering public equities, private 
 
 - [Shopify cash flow scenarios](https://github.com/Mina6020/shopify-cashflow-research) · [Code](https://github.com/Mina6020/shopify-cashflow-research/blob/main/analysis.py) — Five-year cash flow proxy, revenue indexed to 100. Assumptions and sources are in the memo.
 - [Microsoft multiple sensitivity](https://github.com/Mina6020/microsoft-capital-allocation) · [Code](https://github.com/Mina6020/microsoft-capital-allocation/blob/main/analysis.py) — FY2025 operating income times assumed EV/EBIT multiples. Historical inputs are documented in the memo.
-- [Visa multiple sensitivity](https://github.com/Mina6020/visa-network-economics) · [Code](https://github.com/Mina6020/visa-network-economics/blob/main/analysis.py) — FY2025 operating income times assumed EV/EBIT multiples. See the memo for the historical source and limits.
+- [Visa multiple sensitivity](https://github.com/Mina6020/visa-network-economics) · [Code](https://github.com/Mina6020/visa-network-economics/blob/main/analysis.py) — FY2025 adjusted operating income times assumed EV/adjusted EBIT multiples. The memo also reconciles the GAAP basis.
 - [Hypothetical payment economics](https://github.com/Mina6020/stripe-private-market-screen) · [Code](https://github.com/Mina6020/stripe-private-market-screen/blob/main/analysis.py) — Fictional 1tn payment volume and assumed net take rates. This is not a Stripe revenue estimate.
 - [Hypothetical processor pricing](https://github.com/Mina6020/payments-economics-comparison) · [Code](https://github.com/Mina6020/payments-economics-comparison/blob/main/analysis.py) — Fictional 1bn volume at three net take rates. This is a unit economics example, not a company comparison.
 - [Research scenario sensitivity](https://github.com/Mina6020/equity-research-notes) · [Code](https://github.com/Mina6020/equity-research-notes/blob/main/analysis.py) — Shopify example from the research collection. See Shopify.md for assumptions and sources.
@@ -26,7 +26,7 @@ A collection of 20 educational research cases covering public equities, private 
 - [Allocation adjustment](https://github.com/Mina6020/portfolio-rebalancing-planner) · [Code](https://github.com/Mina6020/portfolio-rebalancing-planner/blob/main/analysis.py) — Fictional 100,000 portfolio moving from 60/40 to 55/45. Costs and taxes excluded.
 - [Working capital scenarios](https://github.com/Mina6020/working-capital-forecast) · [Code](https://github.com/Mina6020/working-capital-forecast/blob/main/analysis.py) — Fictional sales and cost assumptions. A longer collection cycle ties up additional cash.
 - [Venture ownership dilution](https://github.com/Mina6020/venture-dilution-model) · [Code](https://github.com/Mina6020/venture-dilution-model/blob/main/analysis.py) — A 2m investment at 8m pre-money gives 20% initial ownership. A subsequent 25% dilution reduces it to 15%.
-- [Terminal valuation sensitivity](https://github.com/Mina6020/valuation-sensitivity-grid) · [Code](https://github.com/Mina6020/valuation-sensitivity-grid/blob/main/analysis.py) — Fictional cash flow of 100, discount rate of 10% and varying perpetual growth.
+- [Terminal valuation sensitivity](https://github.com/Mina6020/valuation-sensitivity-grid) · [Code](https://github.com/Mina6020/valuation-sensitivity-grid/blob/main/analysis.py) — Fictional cash flow of 100; a heatmap varies discount and perpetual growth rates.
 - [Evidence review status](https://github.com/Mina6020/private-diligence-framework) · [Code](https://github.com/Mina6020/private-diligence-framework/blob/main/analysis.py) — Fictional screening example in analysis.py. Counts summarize evidence gaps and do not establish fair value.
 - [Bond duration and convexity](https://github.com/Mina6020/bond-duration-convexity) · [Code](https://github.com/Mina6020/bond-duration-convexity/blob/main/model.py) — How does convexity change a duration-only estimate?
 - [Fund fee drag model](https://github.com/Mina6020/fund-fee-drag-model) · [Code](https://github.com/Mina6020/fund-fee-drag-model/blob/main/model.py) — How do annual fees affect compounded wealth?
@@ -42,3 +42,7 @@ Company notes cite dated public disclosures. Scenario assumptions are illustrati
 ## Earlier exercises
 
 [model.py](model.py) contains introductory fictional calculations.
+
+## Reading the cases
+
+Each case includes a working view, calculation, counterargument and monitoring condition. The equity collection and valuation exercises overlap with the Shopify memo. The payment examples also share a unit-economics theme. Treat them as complementary learning samples rather than independent investment calls.
